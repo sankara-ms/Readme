@@ -26,7 +26,7 @@
 
 <br/>
 
-<i>Open to full-time roles and freelance/project work — I typically reply within 24 hours.</i>
+<i>Open to full-time roles project work — I typically reply within 24 hours.</i>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:0EA5E9&height=100&section=footer" width="100%"/>
 
