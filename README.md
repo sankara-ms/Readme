@@ -24,6 +24,8 @@
 [![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://sankara-profile.onrender.com/)
 [![WhatsApp](https://img.shields.io/badge/-+91_81899_22596-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send?phone=918189922596)
 
+![Profile Views](https://komarev.com/ghpvc/?username=sankara-ms&style=flat-square&label=PROFILE+VIEWS)
+
 <br/>
 
 <i>Open to full-time roles project work — I typically reply within 24 hours.</i>
